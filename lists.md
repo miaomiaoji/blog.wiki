@@ -1,1 +1,0 @@
-1. [window and docuemnt](https://github.com/Jamie0327/Blog/issues/11)
